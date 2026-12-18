@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<!-- Kaya toast, torn in two: Splitie itself. Splash screen, sign-in (after it tears), no groups yet. -->
+<defs>
+<path id="crust" d="M60 34 Q72 25 85 27 Q103 28 103 45 Q109 53 103 61 L103 99 Q103 103 99 103 H21 Q17 103 17 99 L17 61 Q11 53 17 45 Q17 28 35 27 Q48 25 60 34 Z"/>
+<path id="crumb" d="M60 41 Q71 34 83 34 Q96 35 96 47 Q100 53 96 59 L96 96 H24 L24 59 Q20 53 24 47 Q24 35 37 34 Q49 34 60 41 Z"/>
+<clipPath id="tL"><path d="M0 0 H62 L56 40 L64 52 L56 64 L64 76 L56 88 L62 120 H0 Z"/></clipPath>
+<clipPath id="tR"><path d="M120 0 H62 L56 40 L64 52 L56 64 L64 76 L56 88 L62 120 H120 Z"/></clipPath>
+<clipPath id="inL"><use href="#crust" transform="translate(-7 0)"/></clipPath>
+<clipPath id="inR"><use href="#crust" transform="translate(7 0)"/></clipPath>
+<g id="slice"><use href="#crust" fill="#C98A45" stroke="#2B2925" stroke-width="2.6" stroke-linejoin="round"/><use href="#crumb" fill="#F4E4C1"/><path d="M24 50 Q42 44 60 51 Q78 44 96 50 L96 64 Q78 58 60 66 Q42 58 24 64 Z" fill="#7FB069"/></g>
+<g id="face"><circle cx="0" cy="0" r="2.4" fill="#2B2925"/><circle cx="9" cy="0" r="2.4" fill="#2B2925"/><path d="M1.5 6 Q4.5 9 7.5 6" stroke="#2B2925" stroke-width="1.9" fill="none" stroke-linecap="round"/><ellipse cx="-3" cy="6" rx="2.4" ry="1.5" fill="#E9A3A0"/><ellipse cx="12" cy="6" rx="2.4" ry="1.5" fill="#E9A3A0"/></g>
+<g id="butter"><rect x="-9" y="-6" width="18" height="12" rx="2.5" fill="#FFF2B3" stroke="#2B2925" stroke-width="1.8"/><path d="M-6 -3 H1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></g>
+</defs>
+<g transform="translate(-7 0)" clip-path="url(#tL)"><use href="#slice"/></g>
+<g transform="translate(7 0)" clip-path="url(#tR)"><use href="#slice"/></g>
+<path clip-path="url(#inL)" d="M55 0 L49 40 L57 52 L49 64 L57 76 L49 88 L55 120" stroke="#2B2925" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<path clip-path="url(#inR)" d="M69 0 L63 40 L71 52 L63 64 L71 76 L63 88 L69 120" stroke="#2B2925" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<use href="#butter" x="34" y="57"/><use href="#butter" x="86" y="57"/>
+<use href="#face" x="30" y="78"/><use href="#face" x="80" y="78"/>
+</svg>
